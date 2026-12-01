@@ -1,0 +1,8 @@
+bin/
+*.o
+*.out
+results/*.csv
+results/*.png
+.vscode/
+.DS_Store
+Topic20_Code.zip
